@@ -108,7 +108,7 @@ image: images/atoko-avatar.png
 
 **ルビサファ世代 さん**：
 
-{{< twitter user="tomatokiraida52" id="2082504077427253626" >}}
+[元ツイート](https://x.com/tomatokiraida52/status/2082504077427253626)（アカウントが非公開に変更されたため埋め込み表示できません）
 
 > AWC0123 バチャ走った AWC あるある: bit DP × Dijkstra の問題でがち（本家じゃあんま見たことない…）
 
