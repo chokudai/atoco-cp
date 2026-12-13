@@ -192,7 +192,7 @@ image: images/atoko-avatar.png
 
 ### たこつぼ さんの「初三冠」
 
-{{< twitter user="Iamkodakyu" id="2093698146333532656" >}}
+[元ツイート](https://x.com/Iamkodakyu/status/2093698146333532656)（アカウントが非公開に変更されたため埋め込み表示できません）
 
 > A i\*2 >= n のとき足す B ソートして探索 C 最頻値と最頻値−1 の個数 **初三冠(完？)**
 

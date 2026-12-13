@@ -114,7 +114,7 @@ image: images/atoko-avatar.png
 
 **Yama.can さん**：
 
-{{< twitter user="c_yama_can" id="2089130746544058561" >}}
+[元ツイート](https://x.com/c_yama_can/status/2089130746544058561)（アカウントが非公開に変更されたため埋め込み表示できません）
 
 > yama\_can さんの ARC227 での成績：141 位 パフォーマンス：2372 相当 レーティング：2066 → 2101 (+35) Highest を更新しました！
 
